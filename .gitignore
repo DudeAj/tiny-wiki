@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+
+# Virtual environment
+.venv/
+venv/
+env/
+ENV/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+*.egg
+.eggs/
+
+# Jupyter / IPython
+.ipynb_checkpoints/
+*.ipynb
+
+# PyTorch model checkpoints & weights
+*.pth
+*.pt
+*.ckpt
+*.bin
+*.safetensors
+
+# HuggingFace / datasets cache
+cache/
+data/cache/
+~/.cache/huggingface/
+
+# Preprocessed data
+data/tokens.pt
+
+# Logs & training outputs
+logs/
+runs/
+wandb/
+*.log
+*.csv
+*.json
+!dataset_info.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment variables
+.env
+.env.*
